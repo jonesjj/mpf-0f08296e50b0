@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 12.09,
+   "title": "NPR News Now: 7am ET, December 05 | The latest headlines from NPR"
+  },
+  {
+   "startTime": 299.65,
+   "title": "Heather Cox Richardson: December 4, 2026"
+  },
+  {
+   "startTime": 1008.93,
+   "title": "Garrison Keillor: The Column: 12.04.26"
+  },
+  {
+   "startTime": 1211.85,
+   "title": "The Rundown Tech: Banks have a dirty little data-sharing secret"
+  },
+  {
+   "startTime": 1254.01,
+   "title": "The Rundown Tech: DATA PRIVACY"
+  },
+  {
+   "startTime": 1319.44,
+   "title": "The Rundown Tech: META"
+  },
+  {
+   "startTime": 1370.83,
+   "title": "The Rundown Tech: AMAZON"
+  },
+  {
+   "startTime": 1409.38,
+   "title": "The Rundown Tech: COLOSSAL BIOSCIENCES"
+  },
+  {
+   "startTime": 1436.66,
+   "title": "The Rundown Tech: QUICK HITS"
+  },
+  {
+   "startTime": 1458.42,
+   "title": "Wrap-up"
+  }
+ ]
+}

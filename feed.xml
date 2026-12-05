@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>jonesjj morning briefing</title>
+    <link>https://jonesjj.github.io/mpf-0f08296e50b0/</link>
+    <description>A private daily read-aloud of my newsletters.</description>
+    <language>en-us</language>
+    <itunes:block>yes</itunes:block>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:author>jonesjj morning briefing</itunes:author>
+    <itunes:image href="https://jonesjj.github.io/mpf-0f08296e50b0/artwork.jpg?v=1794827867"/>
+    <image><url>https://jonesjj.github.io/mpf-0f08296e50b0/artwork.jpg?v=1794827867</url><title>jonesjj morning briefing</title><link>https://jonesjj.github.io/mpf-0f08296e50b0/</link></image>
+    <item>
+      <title>jonesjj morning briefing — Sat Dec 5</title>
+      <description>Chapters: NPR News Now: 7am ET, December 05 | The latest headlines from NPR · Heather Cox Richardson: December 4, 2026 · Garrison Keillor: The Column: 12.04.26 · The Rundown Tech: Banks have a dirty little data-sharing secret · The Rundown Tech: DATA PRIVACY · The Rundown Tech: META · The Rundown Tech: AMAZON · The Rundown Tech: COLOSSAL BIOSCIENCES · The Rundown Tech: QUICK HITS</description>
+      <guid isPermaLink="false">briefing-2026-12-05-0807.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 13:07:22 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-05-0807.mp3" length="11697485" type="audio/mpeg"/>
+      <itunes:duration>1460</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-05-0807.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Fri Dec 4</title>
+      <description>Chapters: NYT The Headlines: Huang in the Hot Seat, and a New N.S.A. Warning About A.I. Dangers · NPR News Now: 6am ET, December 04 | The latest headlines from NPR · Heather Cox Richardson: December 3, 2026 · Dan Rather: But so much you need to know · The Rundown AI: AI discoveries trigger Big Tech’s encryption alarm · The Rundown AI: BIG TECH &amp; ENCRYPTION · The Rundown AI: ROWAN’S CORNER · The Rundown AI: AI TRAINING · The Rundown AI: NVIDIA · The Rundown AI: COMMUNITY AI WORKFLOW OF THE DAY · Axios Richmond: 1 big thing: A big splash off I-95 · Axios Richmond: 2. Richmond's big tax chill · Axios Richmond: 3. The Current: Magic at Mama J's · Axios Richmond: 4. Richmond takes Vice City · Axios Richmond: 5. A very Gatsby Christmas</description>
+      <guid isPermaLink="false">briefing-2026-12-04-0631.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 11:31:36 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-04-0631.mp3" length="26583281" type="audio/mpeg"/>
+      <itunes:duration>3319</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-04-0631.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Thu Dec 3</title>
+      <description>Chapters: NYT The Headlines: Strait of Hormuz Strikes Surge, and an Ominous Streak of High Temperatu · NPR News Now: 6am ET, December 03 | The latest headlines from NPR · Garrison Keillor: Reduced price on Cheerfulness by Garrison Keillor · Garrison Keillor: The Column: 11.30.26 · The Rundown AI: U.S. senator declares AI a 'national emergency' · The Rundown AI: NATE’S NOTEBOOK · The Rundown AI: AI TRAINING · The Rundown AI: GOOGLE · The Rundown AI: COMMUNITY AI WORKFLOW OF THE DAY · Axios Richmond: 1 big thing: What Dominion's hearings revealed · Axios Richmond: 2. Cashing in on jerseys · Axios Richmond: 3. The Current: Police surveillance toolkit · Axios Richmond: 4. Richmond history, restocked · Axios Richmond: 5. Mad Skillz plays Santa · Axios Richmond: 1 big thing: The future of Richmond rail · Axios Richmond: 2. The price of a crumbling courthouse · Axios Richmond: 3. The Current: Mercy in Bill Martin's death · Axios Richmond: 4. It's Christmas parade weekend · Axios Richmond: 5. Adopt a rat with famous friends</description>
+      <guid isPermaLink="false">briefing-2026-12-03-0630.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 11:30:12 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-03-0630.mp3" length="23039763" type="audio/mpeg"/>
+      <itunes:duration>2876</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-03-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Wed Dec 2</title>
+      <description>Chapters: NYT The Headlines: The Supreme Court Battle Over ‘America’s Rifle,’ and Lawmakers Slam Jen · NPR News Now: 6am ET, December 02 | The latest headlines from NPR · Heather Cox Richardson: December 1, 2026 · The Rundown AI: Amazon ships a top U.S. open model · The Rundown AI: AMAZON · The Rundown AI: META · The Rundown AI: AI TRAINING · The Rundown AI: AI RESEARCH · The Rundown AI: COMMUNITY AI WORKFLOW OF THE DAY · The Rundown Tech: SpaceX and Tesla near $4T merger · The Rundown Tech: ELON MUSK · The Rundown Tech: WEARABLES · The Rundown Tech: APPLE · The Rundown Tech: NVIDIA · The Rundown Tech: QUICK HITS</description>
+      <guid isPermaLink="false">briefing-2026-12-02-0630.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 11:30:13 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-02-0630.mp3" length="20665726" type="audio/mpeg"/>
+      <itunes:duration>2580</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-02-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Tue Dec 1</title>
+      <description>Chapters: NYT The Headlines: Millions of Kids Are Losing Food Stamps, and Wall Street’s Bad Month · NPR News Now: 6am ET, December 01 | The latest headlines from NPR · Heather Cox Richardson: November 30, 2026 · Dan Rather: All ideas are on the table to curtail Trump · Garrison Keillor: Serenity at 70, Gaiety at 80: Why You Should Keep On Getting Older · Garrison Keillor: Continuing · The Rundown AI: ⏸ The AI slowdown, round 2 · The Rundown AI: OPENAI · The Rundown AI: ANTHROPIC · The Rundown AI: AI TRAINING · The Rundown AI: AI &amp; SECURITY · The Rundown AI: COMMUNITY AI WORKFLOW OF THE DAY · Axios Richmond: 1 big thing: Scoop — WinterWorld responds to complaints · Axios Richmond: 2. Richmond's airport levels up · Axios Richmond: 3. The Current: Lilly Pad lifeline · Axios Richmond: 4. Holiday shopping pays off · Axios Richmond: 5. Your next job could be on the moon</description>
+      <guid isPermaLink="false">briefing-2026-12-01-0630.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 11:30:07 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-01-0630.mp3" length="22900462" type="audio/mpeg"/>
+      <itunes:duration>2859</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-01-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Mon Nov 30</title>
+      <description>Chapters: NYT The Headlines: The Far Right’s Big Night in Spain, and the Link Between Gold and Deadl · NPR News Now: 6am ET, November 30 | The latest headlines from NPR · Dan Rather: A Reason To Smile · The Rundown AI: Encryption may be AI's next math target · The Rundown AI: AI &amp; SECURITY · The Rundown AI: THE RUNDOWN ROUNDTABLE · The Rundown AI: AI TRAINING · The Rundown AI: AI &amp; INVESTING · The Rundown AI: COMMUNITY AI WORKFLOW OF THE DAY · Axios Richmond: 1 big thing: Virginia's $200M wellness resort · Axios Richmond: 2. The getaway you can book now · Axios Richmond: 3. The Current: Lewis Ginter strike ends · Axios Richmond: 4. Richmond's newest private club · Axios Richmond: 5. Free bagels, baby!</description>
+      <guid isPermaLink="false">briefing-2026-11-30-0630.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 11:30:13 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-11-30-0630.mp3" length="17451890" type="audio/mpeg"/>
+      <itunes:duration>2178</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-11-30-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Sun Nov 29</title>
+      <description>Chapters: NPR News Now: 6am ET, November 29 | The latest headlines from NPR · Heather Cox Richardson: November 28, 2026</description>
+      <guid isPermaLink="false">briefing-2026-11-29-0630.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 11:30:11 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-11-29-0630.mp3" length="6495602" type="audio/mpeg"/>
+      <itunes:duration>810</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-11-29-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+  </channel>
+</rss>
