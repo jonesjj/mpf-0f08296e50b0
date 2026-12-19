@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 11.08,
+   "title": "NPR News Now: 7am ET, December 13 | The latest headlines from NPR"
+  },
+  {
+   "startTime": 298.63,
+   "title": "Heather Cox Richardson: December 12, 2026"
+  },
+  {
+   "startTime": 569.65,
+   "title": "Garrison Keillor: The Column: 12.12.26"
+  },
+  {
+   "startTime": 812.33,
+   "title": "Wrap-up"
+  }
+ ]
+}

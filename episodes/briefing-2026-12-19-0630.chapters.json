@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 11.02,
+   "title": "NPR News Now: 6am ET, December 19 | The latest headlines from NPR"
+  },
+  {
+   "startTime": 298.58,
+   "title": "Heather Cox Richardson: December 18, 2026"
+  },
+  {
+   "startTime": 699.66,
+   "title": "The Rundown Tech: TikTok's endless scroll costs $2B"
+  },
+  {
+   "startTime": 756.27,
+   "title": "The Rundown Tech: LATEST DEVELOPMENTS"
+  },
+  {
+   "startTime": 839.29,
+   "title": "The Rundown Tech: BIOTECH"
+  },
+  {
+   "startTime": 913.27,
+   "title": "The Rundown Tech: CONNECTED CARS"
+  },
+  {
+   "startTime": 979.2,
+   "title": "The Rundown Tech: QUICK HITS"
+  },
+  {
+   "startTime": 1077.24,
+   "title": "Wrap-up"
+  }
+ ]
+}
