@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>jonesjj morning briefing</title>
+    <link>https://jonesjj.github.io/mpf-0f08296e50b0/</link>
+    <description>A private daily read-aloud of my newsletters.</description>
+    <language>en-us</language>
+    <itunes:block>yes</itunes:block>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:author>jonesjj morning briefing</itunes:author>
+    <itunes:image href="https://jonesjj.github.io/mpf-0f08296e50b0/artwork.jpg?v=1794827867"/>
+    <image><url>https://jonesjj.github.io/mpf-0f08296e50b0/artwork.jpg?v=1794827867</url><title>jonesjj morning briefing</title><link>https://jonesjj.github.io/mpf-0f08296e50b0/</link></image>
+    <item>
+      <title>jonesjj morning briefing — Sat Dec 26</title>
+      <description>Chapters: NPR News Now: 6am ET, December 26 | The latest headlines from NPR · Garrison Keillor: The Column: 12.25.26 · Garrison Keillor: DECEMBER POETRY CONTEST WINNERS</description>
+      <guid isPermaLink="false">briefing-2026-12-26-0630.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 11:30:08 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-26-0630.mp3" length="5588701" type="audio/mpeg"/>
+      <itunes:duration>697</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-26-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Sat Dec 26</title>
+      <description>Chapters: NPR News Now: 4am ET, December 26 | The latest headlines from NPR · Garrison Keillor: The Column: 12.25.26</description>
+      <guid isPermaLink="false">briefing-2026-12-26-0435.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 09:35:44 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-26-0435.mp3" length="4484875" type="audio/mpeg"/>
+      <itunes:duration>559</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-26-0435.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Thu Dec 24</title>
+      <description>Chapters: NPR News Now: 6am ET, December 24 | The latest headlines from NPR · Heather Cox Richardson: December 23, 2026 · Dan Rather: In need of a win, Trump sets his sights close to home.</description>
+      <guid isPermaLink="false">briefing-2026-12-24-0630.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 11:30:15 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-24-0630.mp3" length="8540602" type="audio/mpeg"/>
+      <itunes:duration>1066</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-24-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Wed Dec 23</title>
+      <description>Chapters: NYT The Headlines: U.S. Ramps Up Planning for Possible Cuba Strikes, and Trump’s $25 Milli · NPR News Now: 6am ET, December 23 | The latest headlines from NPR · Heather Cox Richardson: December 22, 2026 · Garrison Keillor: The Column: 12.22.26 · Axios Richmond: 1 big thing: The year in good news · Axios Richmond: 2. Scoop: Santa's got competition · Axios Richmond: 3. The Current: Capital One's nearly $1B deal · Axios Richmond: 4. Born to roam · Axios Richmond: 5. Where to ring in 2027</description>
+      <guid isPermaLink="false">briefing-2026-12-23-0630.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 11:30:13 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-23-0630.mp3" length="13674762" type="audio/mpeg"/>
+      <itunes:duration>1707</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-23-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Tue Dec 22</title>
+      <description>Chapters: NYT The Headlines: Israel’s New Prime Minister Heads to Mar-a-Lago, and Americans Can’t Af · NPR News Now: 6am ET, December 22 | The latest headlines from NPR · Heather Cox Richardson: December 21, 2026 · Dan Rather: The process could make or break the new class of elected Democrats · Axios Richmond: 1 big thing: It's Parney time · Axios Richmond: 2. Richmond's 2026 naughty list · Axios Richmond: 3. The Current: Avula's City Hall report card · Axios Richmond: 4. Killer burgers in the Fan · Axios Richmond: 5. A bank-turned-boxing gym</description>
+      <guid isPermaLink="false">briefing-2026-12-22-0630.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 11:30:09 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-22-0630.mp3" length="19511220" type="audio/mpeg"/>
+      <itunes:duration>2436</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-22-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Mon Dec 21</title>
+      <description>Chapters: NYT The Headlines: Trump Officials Celebrate Immigrant Exodus, and Iran’s Big Bet on Gold · NPR News Now: 6am ET, December 21 | The latest headlines from NPR · Heather Cox Richardson: December 20, 2026 · Dan Rather: A Reason To Smile · Axios Richmond: 1 big thing: 'Tis the sneezin' · Axios Richmond: 2. A new school in Google's backyard · Axios Richmond: 3. The Current: Halfway to normal on I-64 · Axios Richmond: 4. Texas Beach is back · Axios Richmond: 5. A night owl's dream</description>
+      <guid isPermaLink="false">briefing-2026-12-21-0630.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 11:30:10 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-21-0630.mp3" length="16351519" type="audio/mpeg"/>
+      <itunes:duration>2041</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-21-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Sun Dec 20</title>
+      <description>Chapters: NPR News Now: 6am ET, December 20 | The latest headlines from NPR · Garrison Keillor: The Column: 12.19.26</description>
+      <guid isPermaLink="false">briefing-2026-12-20-0630.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 11:30:09 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-20-0630.mp3" length="4412914" type="audio/mpeg"/>
+      <itunes:duration>550</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-20-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+  </channel>
+</rss>

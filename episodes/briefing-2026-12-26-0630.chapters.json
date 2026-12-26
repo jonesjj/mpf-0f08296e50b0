@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 9.64,
+   "title": "NPR News Now: 6am ET, December 26 | The latest headlines from NPR"
+  },
+  {
+   "startTime": 297.2,
+   "title": "Garrison Keillor: The Column: 12.25.26"
+  },
+  {
+   "startTime": 553.33,
+   "title": "Garrison Keillor: DECEMBER POETRY CONTEST WINNERS"
+  },
+  {
+   "startTime": 695.2,
+   "title": "Wrap-up"
+  }
+ ]
+}

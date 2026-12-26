@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 11.13,
+   "title": "NPR News Now: 6am ET, December 24 | The latest headlines from NPR"
+  },
+  {
+   "startTime": 298.68,
+   "title": "Heather Cox Richardson: December 23, 2026"
+  },
+  {
+   "startTime": 647.44,
+   "title": "Dan Rather: In need of a win, Trump sets his sights close to home."
+  },
+  {
+   "startTime": 1063.84,
+   "title": "Wrap-up"
+  }
+ ]
+}
