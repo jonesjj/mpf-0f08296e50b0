@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 11.08,
+   "title": "NPR News Now: 6am ET, January 01 | The latest headlines from NPR"
+  },
+  {
+   "startTime": 298.63,
+   "title": "Heather Cox Richardson: December 31, 2026"
+  },
+  {
+   "startTime": 366.5,
+   "title": "Garrison Keillor: The Column: 01.01.27"
+  },
+  {
+   "startTime": 602.04,
+   "title": "Wrap-up"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 12.41,
+   "title": "NPR News Now: 6am ET, December 31 | The latest headlines from NPR"
+  },
+  {
+   "startTime": 299.96,
+   "title": "Heather Cox Richardson: December 30, 2026"
+  },
+  {
+   "startTime": 566.36,
+   "title": "Dan Rather: Trump is not finished with his D.C. rebrand"
+  },
+  {
+   "startTime": 998.16,
+   "title": "The Rundown AI: The Rundown's 2026 year in review"
+  },
+  {
+   "startTime": 1040.8,
+   "title": "The Rundown AI: THE RUNDOWN YEAR IN REVIEW"
+  },
+  {
+   "startTime": 1110.78,
+   "title": "The Rundown AI: NATE\u2019S NOTEBOOK"
+  },
+  {
+   "startTime": 1209.57,
+   "title": "The Rundown AI: AI TRAINING"
+  },
+  {
+   "startTime": 1256.44,
+   "title": "The Rundown AI: COMMUNITY WORKFLOWS"
+  },
+  {
+   "startTime": 1339.14,
+   "title": "The Rundown AI: HOW AI CHANGED OUR COMMUNITY\u2019S YEAR"
+  },
+  {
+   "startTime": 1463.48,
+   "title": "Wrap-up"
+  }
+ ]
+}

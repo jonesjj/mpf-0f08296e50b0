@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 11.42,
+   "title": "NYT The Headlines: Trump Says U.S. Has Attacked Cuba"
+  },
+  {
+   "startTime": 585.53,
+   "title": "NPR News Now: 6am ET, December 28 | The latest headlines from NPR"
+  },
+  {
+   "startTime": 873.09,
+   "title": "The Rundown AI: The year AI agents took over"
+  },
+  {
+   "startTime": 918.31,
+   "title": "The Rundown AI: AI IN 2026"
+  },
+  {
+   "startTime": 1018.41,
+   "title": "The Rundown AI: THE RUNDOWN ROUNDTABLE"
+  },
+  {
+   "startTime": 1131.94,
+   "title": "The Rundown AI: AI TRAINING"
+  },
+  {
+   "startTime": 1188.28,
+   "title": "The Rundown AI: AI CHIP EXPORTS"
+  },
+  {
+   "startTime": 1259.89,
+   "title": "The Rundown AI: COMMUNITY AI WORKFLOW OF THE DAY"
+  },
+  {
+   "startTime": 1414.11,
+   "title": "Wrap-up"
+  }
+ ]
+}

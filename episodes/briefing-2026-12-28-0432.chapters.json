@@ -1,0 +1,21 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro"
+  },
+  {
+   "startTime": 9.4,
+   "title": "NPR News Now: 4am ET, December 28 | The latest headlines from NPR"
+  },
+  {
+   "startTime": 296.96,
+   "title": "Dan Rather: A Reason To Smile"
+  },
+  {
+   "startTime": 369.55,
+   "title": "Wrap-up"
+  }
+ ]
+}

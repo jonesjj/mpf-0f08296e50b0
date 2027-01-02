@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>jonesjj morning briefing</title>
+    <link>https://jonesjj.github.io/mpf-0f08296e50b0/</link>
+    <description>A private daily read-aloud of my newsletters.</description>
+    <language>en-us</language>
+    <itunes:block>yes</itunes:block>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:author>jonesjj morning briefing</itunes:author>
+    <itunes:image href="https://jonesjj.github.io/mpf-0f08296e50b0/artwork.jpg?v=1794827867"/>
+    <image><url>https://jonesjj.github.io/mpf-0f08296e50b0/artwork.jpg?v=1794827867</url><title>jonesjj morning briefing</title><link>https://jonesjj.github.io/mpf-0f08296e50b0/</link></image>
+    <item>
+      <title>jonesjj morning briefing — Sat Jan 2</title>
+      <description>Chapters: NPR News Now: 6am ET, January 02 | The latest headlines from NPR · The Rundown AI: The Rundown’s 2027 AI predictions · The Rundown AI: AI PREDICTIONS · The Rundown AI: ROWAN’S CORNER · The Rundown AI: AI TRAINING · The Rundown AI: ANTHROPIC · The Rundown AI: HOW AI CHANGED OUR COMMUNITY’S YEAR</description>
+      <guid isPermaLink="false">briefing-2027-01-02-0630.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 11:30:14 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2027-01-02-0630.mp3" length="6859337" type="audio/mpeg"/>
+      <itunes:duration>856</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2027-01-02-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Fri Jan 1</title>
+      <description>Chapters: NPR News Now: 6am ET, January 01 | The latest headlines from NPR · Heather Cox Richardson: December 31, 2026 · Garrison Keillor: The Column: 01.01.27</description>
+      <guid isPermaLink="false">briefing-2027-01-01-0630.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 11:30:09 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2027-01-01-0630.mp3" length="4875767" type="audio/mpeg"/>
+      <itunes:duration>608</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2027-01-01-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Thu Dec 31</title>
+      <description>Chapters: NPR News Now: 6am ET, December 31 | The latest headlines from NPR · Heather Cox Richardson: December 30, 2026 · Dan Rather: Trump is not finished with his D.C. rebrand · The Rundown AI: The Rundown's 2026 year in review · The Rundown AI: THE RUNDOWN YEAR IN REVIEW · The Rundown AI: NATE’S NOTEBOOK · The Rundown AI: AI TRAINING · The Rundown AI: COMMUNITY WORKFLOWS · The Rundown AI: HOW AI CHANGED OUR COMMUNITY’S YEAR</description>
+      <guid isPermaLink="false">briefing-2026-12-31-0630.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 11:30:13 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-31-0630.mp3" length="11738165" type="audio/mpeg"/>
+      <itunes:duration>1465</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-31-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Wed Dec 30</title>
+      <description>Chapters: NYT The Headlines: Trump Says U.S. Is ‘Not Finished’ With Cuba, and Meta A.I. Chief’s Cont · NPR News Now: 6am ET, December 30 | The latest headlines from NPR · Heather Cox Richardson: December 29, 2026 · Dan Rather: A smoke screen at home · Garrison Keillor: The Column: 12.28.26 · The Rundown AI: AI’s year of math breakthroughs · The Rundown AI: AI IN MATH · The Rundown AI: ANTHROPIC · The Rundown AI: AI TRAINING · The Rundown AI: AI BUZZWORDS · The Rundown AI: HOW AI CHANGED OUR COMMUNITY’S YEAR · The Rundown AI: Grading our 2026 AI predictions · The Rundown AI: AI PREDICTIONS · The Rundown AI: AI IN SCIENCE · The Rundown AI: AI TRAINING · The Rundown AI: GOOGLE · The Rundown AI: HOW AI CHANGED OUR COMMUNITY’S YEAR · The Rundown Tech: 7 tech stories that shaped 2026 · The Rundown Tech: LATEST DEVELOPMENTS · The Rundown Tech: TESLA · The Rundown Tech: CYBERSECURITY · The Rundown Tech: BYTEDANCE · The Rundown Tech: QUICK HITS</description>
+      <guid isPermaLink="false">briefing-2026-12-30-0630.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 11:30:18 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-30-0630.mp3" length="29763938" type="audio/mpeg"/>
+      <itunes:duration>3716</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-30-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Tue Dec 29</title>
+      <description>Chapters: NYT The Headlines: Experts Question Trump’s Justification for Cuba Strikes, and U.S. Faces · NPR News Now: 6am ET, December 29 | The latest headlines from NPR</description>
+      <guid isPermaLink="false">briefing-2026-12-29-0630.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:15 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-29-0630.mp3" length="6562013" type="audio/mpeg"/>
+      <itunes:duration>819</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-29-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Mon Dec 28</title>
+      <description>Chapters: NYT The Headlines: Trump Says U.S. Has Attacked Cuba · NPR News Now: 6am ET, December 28 | The latest headlines from NPR · The Rundown AI: The year AI agents took over · The Rundown AI: AI IN 2026 · The Rundown AI: THE RUNDOWN ROUNDTABLE · The Rundown AI: AI TRAINING · The Rundown AI: AI CHIP EXPORTS · The Rundown AI: COMMUNITY AI WORKFLOW OF THE DAY</description>
+      <guid isPermaLink="false">briefing-2026-12-28-0630.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 11:30:08 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-28-0630.mp3" length="11377343" type="audio/mpeg"/>
+      <itunes:duration>1420</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-28-0630.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>jonesjj morning briefing — Mon Dec 28</title>
+      <description>Chapters: NPR News Now: 4am ET, December 28 | The latest headlines from NPR · Dan Rather: A Reason To Smile</description>
+      <guid isPermaLink="false">briefing-2026-12-28-0432.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 09:32:22 +0000</pubDate>
+      <enclosure url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-28-0432.mp3" length="3015099" type="audio/mpeg"/>
+      <itunes:duration>376</itunes:duration>
+      <podcast:chapters url="https://jonesjj.github.io/mpf-0f08296e50b0/episodes/briefing-2026-12-28-0432.chapters.json" type="application/json+chapters"/>
+    </item>
+  </channel>
+</rss>
